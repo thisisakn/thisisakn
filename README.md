@@ -18,11 +18,21 @@ Experienced in designing scalable **microservices architectures**, modernizing l
 - **Problem Solving & Critical Thinking** – Root-cause analysis and solution design
 - **Soft Skills** – Conflict resolution, time management, decision making, continuous learning
 
+## Technical Skills
+- **Languages** – TypeScript, JavaScript (ES6+), Node.js, Java, Python, PHP, C#
+- **Frontend & Mobile** – React.js, Next.js, React Native, Vue.js, Apache Cordova
+- **Backend Frameworks** – Express.js, Spring Boot, Laravel, Django, Flask, CodeIgniter
+- **Databases & Caching** – MongoDB, MySQL/MariaDB, MS SQL Server,PostgreSQL, Redis, Elasticsearch, SQLite
+- **Cloud & DevOps** – AWS (ECS/Fargate, Lambda, S3, API Gateway, Amplify), GCP, Docker, GitHub Actions, Jenkins, AWS CodePipeline, Ansible
+- **Messaging, Real-Time & Testing** – Apache Kafka, RabbitMQ, WebRTC, WebSockets, unit and integration testing, Selenium
+- **LLM & Generative AI** – Large Language Models (LLMs), Prompt Engineering, Retrieval-Augmented Generation (RAG), AI API Integration (OpenAI, Anthropic Claude), AI Agent Development
+- **AI-Assisted Development** – Claude Code, GitHub Copilot
+
 
 ## Contact Me
-[<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />](mailto:alex.clud2004@gmail.com)
+[<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />](mailto:alex.cloud2004@gmail.com)
 [<img src="https://img.shields.io/badge/viber-685EA9?style=for-the-badge&logo=viber&logoColor=white" />](https://msng.link/o/?+66660609210=vi)
-[<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />](https://www.linkedin.com/in/aung-kyaw-nyunt-02755313a/)  
+[<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />](https://www.linkedin.com/in/aungkyawnyunt/)  
 
 ## npm packages by me
 I have another message for you.
